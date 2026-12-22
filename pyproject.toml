@@ -21,7 +21,7 @@ requests = "^2.31.0"
 # Dependencies just for developer machines and CI.
 [tool.poetry.dev-dependencies]
 # pytest and useful pytest libraries and tools.
-pytest = "^7.4.0"
+pytest = "^9.0.3"
 pytest-cov = "4.1.0"
 pytest-mock = "3.11.1"
 pytest-asyncio = "0.21.0"
